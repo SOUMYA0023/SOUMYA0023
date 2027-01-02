@@ -152,7 +152,7 @@
 |:---|:---|
 | Full-stack cricket stats tracker — match logging, career analytics, innings breakdowns, and performance graphs. | AI link analyzer — summarizes articles, scores credibility, detects bias, and extracts key facts from any URL. |
 | `Python` `Flask` `MongoDB` `Chart.js` `React` | `TypeScript` `Next.js` `OpenAI` `LangChain` `Supabase` |
-| [![Repo](https://img.shields.io/badge/Repository-58A6FF?style=flat-square&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/SOUMYA0023/Cricket-Performance-Logger) | [![Repo](https://img.shields.io/badge/Repository-58A6FF?style=flat-square&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/SOUMYA0023/LinkLens) |
+| [![Repo](https://img.shields.io/badge/Repository-58A6FF?style=flat-square&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/SOUMYA0023/Cricket-Peformance-Logger) | [![Repo](https://img.shields.io/badge/Repository-58A6FF?style=flat-square&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/SOUMYA0023/LinkLens) |
 
 </div>
 
@@ -208,6 +208,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:0D1117&height=80&section=footer" width="100%" />
 
-<sub>© 2025 Soumya Suman Kar &nbsp;·&nbsp; <a href="https://github.com/SOUMYA0023">github.com/SOUMYA0023</a></sub>
+<sub>© 2027 Soumya Suman Kar &nbsp;·&nbsp; <a href="https://github.com/SOUMYA0023">github.com/SOUMYA0023</a></sub>
 
 </div>
